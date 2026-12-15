@@ -1,0 +1,6 @@
+name: controle_financeiro_pessoal
+description: Gerenciador financeiro em linha de comando desenvolvido em Dart.
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'

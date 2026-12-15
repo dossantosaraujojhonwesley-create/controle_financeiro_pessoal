@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "controle_financeiro_pessoal"
+  ],
+  "packages": [
+    {
+      "name": "controle_financeiro_pessoal",
+      "version": "1.0.0",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}

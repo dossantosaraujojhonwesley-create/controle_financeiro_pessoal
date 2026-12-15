@@ -1,0 +1,14 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "controle_financeiro_pessoal",
+      "rootUri": "../",
+      "packageUri": "lib/",
+      "languageVersion": "3.0"
+    }
+  ],
+  "generator": "pub",
+  "generatorVersion": "3.14.1",
+  "pubCache": "file:///C:/Users/jhon/AppData/Local/Pub/Cache"
+}
